@@ -31,7 +31,7 @@
 {% endif %}
 
 <meta property="og:locale" content="{% if page_lang == 'zh-CN' %}zh_CN{% else %}en{% endif %}">
-{% if page.alternate_url %}<link rel="alternate" hreflang="{% if page_lang == 'zh-CN' %}en{% else %}zh-CN{% endif %}" href="{{ page.alternate_url | relative_url }}">{% endif %}
+{% if page.alternate_url %}<link rel="alternate" hreflang="{% if page_lang == 'zh-CN' %}en{% else %}zh-CN{% endif %}" href="{{ page.alternate_url | absolute_url }}">{% endif %}
 <meta property="og:site_name" content="{{ site.title }}">
 <meta property="og:title" content="{{ site.title }}">
 
