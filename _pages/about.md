@@ -12,14 +12,15 @@ redirect_from:
 
 I am an Associate Professor in the School of Electronic and Information Engineering at **Lanzhou Jiaotong University** (兰州交通大学), and a Visiting Scholar at Queen's University Belfast, UK. Previously, I obtained my Ph.D. from Beijing Jiaotong University (北京交通大学).
 
-My research interests primarily focus on **time series analysis, causal learning, evolutionary computation, and uncertain artificial intelligence**. I was honored with the **2025 ACM Lanzhou Chapter Doctoral Dissertation Award**.
+My research interests primarily focus on **time series analysis, causal learning, evolutionary computation, and uncertain artificial intelligence**. I was honored with the **2025 ACM Lanzhou Chapter Doctoral Dissertation Award** and the **Lanzhou Youth Innovation Talent** (兰州市青年创新人才) title.
 
-I have published over 17 academic papers in top-tier international and national journals and conferences, including IEEE TFS, KBS, ASC, Acta Automatica Sinica, CVPR, and WACV. I have led and participated in several research projects, including the Fundamental Research Funds for the Central Universities, the National Natural Science Foundation of China (NSFC), the National Key R&D Program of China, and National Key Laboratory Open Projects. Additionally, I hold 5 software copyrights and 3 invention patents.
+I have published 20 academic papers in top-tier international and national journals and conferences, including IEEE TFS, KBS, ASC, Acta Automatica Sinica, CVPR, WACV, and AAAI. I have led and participated in several research projects, including the Fundamental Research Funds for the Central Universities, the National Natural Science Foundation of China (NSFC), the National Key R&D Program of China, and National Key Laboratory Open Projects. Additionally, I hold 5 software copyrights and 3 invention patents.
 
 I am a professional member of ACM and CCF, and serve as a reviewer for prominent academic journals including IEEE TFS, IEEE TCYB, IEEE TNNLS, and Neural Networks (NN).
 
 <span class='anchor' id='-news'></span>
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 One paper was accepted by AAAI 2027 (CCF-A)!
 - *2026.01*: &nbsp;🎉🎉 One paper was accepted by IEEE TFS 2026 (SCI Q1)!
 - *2025.01*: &nbsp;🎉🎉 One paper was accepted by WACV 2026! Look forward to meeting you in Alaska!
 - *2024.12*: &nbsp;🎉🎉 One paper was accepted by CBM 2026 (SCI Q1)!
@@ -38,6 +39,18 @@ I am a professional member of ACM and CCF, and serve as a reviewer for prominent
 
 <span class='anchor' id='-publications'></span>
 # 📝 Selected Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/AAAI2027.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+Deb-SR: A Debiased Framework for Sequential Recommendation via LLM and Counterfactual Augmentation
+
+Zeyu Cao, Wei Chen, Chuangying Zhu, Long Li, Jialun Liang, Xuemin Wang, **Xiaoqian Liu**, Liang Chang
+
+<span style="color: red;">AAAI 2027 (CCF-A)</span>
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025</div><img src='images/CVPR2025.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -183,6 +196,7 @@ Yichi Zhang, Hui Yin, **Xiaoqian Liu**, Hua Huang, Xinyang Hou
 
 <span class='anchor' id='-projects'></span>
 # 📂 Projects
+- **Lanzhou Youth Innovation Talent Project** (兰州市青年创新人才项目), Causal Discovery and Online State Inference Methods for Track Inspection Data (面向轨道检测数据的因果发现与在线状态推理方法), 2026.11-2028.11, PI
 - **Lanzhou Jiaotong University Tianyou Postdoctoral Key Project**, Research on Multi-dimensional Uncertainty Modeling Methods for Non-stationary Time Series Data, 2026-2028, PI
 - **Fundamental Research Funds for the Central Universities**, Research on Representation and Prediction Theory of Dynamic Nonlinear Non-stationary Time Series Based on Fuzzy Cognitive Maps, 2022-2024, PI
 - **Industry Collaboration Project**, Railway Safety Management Knowledge Q&A System Pre-research and Track State Recognition Model Research, 2025-2026, PI
@@ -218,6 +232,8 @@ I am recruiting motivated students interested in Uncertainty Artificial Intellig
 
 - **Chenhao Cao** (曹晨昊): First-year graduate student, School of Electronic and Information Engineering, Lanzhou Jiaotong University
 - **Weixuan Xie** (谢炜炫): Second-year undergraduate student, Lanzhou Jiaotong University
+- **Zhihao Hu** (胡智浩): Undergraduate student, Lanzhou Jiaotong University
+- **Zelin Xu** (许泽霖): Undergraduate student, Lanzhou Jiaotong University
 
 <span class='anchor' id='-contact'></span>
 # 📧 Contact
