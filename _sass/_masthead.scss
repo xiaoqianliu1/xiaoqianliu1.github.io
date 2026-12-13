@@ -34,12 +34,40 @@
 }
 
 .masthead__menu {
+  position: relative;
+  padding-right: 4.25rem;
 
   ul {
     margin: 0;
     padding: 0;
     clear: both;
     list-style-type: none;
+  }
+}
+
+.masthead__lang-switch {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  z-index: 11;
+  transform: translateY(-50%);
+
+  a {
+    display: inline-block;
+    padding: 0.4em 0.85em;
+    border: 1px solid $primary-color;
+    border-radius: 999px;
+    color: $primary-color;
+    font-size: $type-size-6;
+    font-weight: 700;
+    line-height: 1;
+    text-decoration: none;
+    white-space: nowrap;
+
+    &:hover {
+      color: #fff;
+      background-color: $primary-color;
+    }
   }
 }
 

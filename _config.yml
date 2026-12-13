@@ -1,16 +1,21 @@
 # Site Settings
 title                    : "Xiaoqian Liu"
 description              : "School of Electronic and Information Engineering, Lanzhou Jiaotong University"
+description_zh           : "兰州交通大学电子与信息工程学院"
 repository               : "xiaoqianliu1/xiaoqianliu1.github.io"
 google_scholar_stats_use_cdn : true
 
 # Site Author
 author:
   name             : "Xiaoqian Liu"
+  name_zh          : "刘晓倩"
   avatar           : "images/lxq.png"
   bio              : "Associate Professor | Master's Supervisor | Gansu Longyuan Talent"
+  bio_zh           : "副教授 | 硕士生导师 | 甘肃省陇原人才"
   location         : "Lanzhou, Gansu, China"
+  location_zh      : "中国甘肃兰州"
   employer         : "Lanzhou Jiaotong University"
+  employer_zh      : "兰州交通大学"
   googlescholar    : "https://scholar.google.com/citations?user=OMIyPGQAAAAJ&hl=zh-CN"
   email            : "xiaoqianliu@mail.lzjtu.cn"
   orcid            : "https://orcid.org/yourorcidurl"

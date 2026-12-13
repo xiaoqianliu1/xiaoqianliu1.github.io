@@ -3,6 +3,8 @@ permalink: /
 title: ""
 excerpt: ""
 author_profile: true
+lang: en
+alternate_url: /zh/
 redirect_from: 
   - /about/
   - /about.html
@@ -40,7 +42,7 @@ I am a professional member of ACM and CCF, and serve as a reviewer for prominent
 <span class='anchor' id='-publications'></span>
 # 📝 Selected Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/AAAI2027.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src="{{ '/images/AAAI2027.png' | relative_url }}" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Deb-SR: A Debiased Framework for Sequential Recommendation via LLM and Counterfactual Augmentation
@@ -52,7 +54,7 @@ Zeyu Cao, Wei Chen, Chuangying Zhu, Long Li, Jialun Liang, Xuemin Wang, **Xiaoqi
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025</div><img src='images/CVPR2025.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025</div><img src="{{ '/images/CVPR2025.png' | relative_url }}" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Sport Field Calibration with NeRF-guided Camera Optimization from a Single Image](https://openaccess.thecvf.com/content/CVPR2025W/CVSPORTS/papers/Fan_Sport_Field_Calibration_with_NeRF-guided_Camera_Optimization_from_a_Single_CVPRW_2025_paper.pdf)
@@ -65,7 +67,7 @@ Liang Fan, **Xiaoqian Liu**, Malcolm Roberts
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">WACV 2026</div><img src='images/WACV2026.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">WACV 2026</div><img src="{{ '/images/WACV2026.png' | relative_url }}" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [TacticalCalib: End-to-End 6-DoF Camera Pose Regression for Tactical Camera Calibration](https://openaccess.thecvf.com/content/WACV2026/papers/Fan_TacticalCalib_End-to-End_6-DoF_Camera_Pose_Regression_for_Tactical_Camera_Calibration_WACV_2026_paper.pdf)
@@ -78,7 +80,7 @@ Liang Fan, **Xiaoqian Liu**, Zhi Chen, Lingkai Yang
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TFS 2026</div><img src='images/TFS2026.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TFS 2026</div><img src="{{ '/images/TFS2026.png' | relative_url }}" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Hybrid Offline-Online Learning of Fuzzy Cognitive Maps for Forecasting Nonstationary Streaming Time Series
@@ -90,7 +92,7 @@ Hybrid Offline-Online Learning of Fuzzy Cognitive Maps for Forecasting Nonstatio
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TFS 2024</div><img src='images/TFS2024.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TFS 2024</div><img src="{{ '/images/TFS2024.png' | relative_url }}" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Long-term interpretable air quality trend forecasting via directed interval fuzzy cognitive maps](https://ieeexplore.ieee.org/document/10705349)
@@ -103,7 +105,7 @@ Hybrid Offline-Online Learning of Fuzzy Cognitive Maps for Forecasting Nonstatio
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">KBS 2024</div><img src='images/KBS2024.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">KBS 2024</div><img src="{{ '/images/KBS2024.png' | relative_url }}" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Learning high-order fuzzy cognitive maps via multimodal artificial bee colony algorithm and nearest-better clustering](https://www.sciencedirect.com/science/article/pii/S0950705124004077)
@@ -116,7 +118,7 @@ Zhuofan Li, **Xiaoqian Liu**, Yingjun Zhang, Jiahu Qin, Wei Xing Zheng, Jingping
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ESWA 2023</div><img src='images/ESWA2023.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ESWA 2023</div><img src="{{ '/images/ESWA2023.png' | relative_url }}" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [DAGCRN: Graph convolutional recurrent network for traffic forecasting with dynamic adjacency matrix](https://www.sciencedirect.com/science/article/pii/S0957417423007612)
@@ -135,7 +137,7 @@ Zhen Shi, Yingjun Zhang, Jingping Wang, Jiahu Qin, **Xiaoqian Liu**, Hui Yin, Hu
 
 <div id="all-publications" style="display: none; margin-top: 20px;" markdown="1">
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CBM 2026</div><img src='images/CBM2026.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CBM 2026</div><img src="{{ '/images/CBM2026.png' | relative_url }}" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Degradation Dynamic Characteristics and Onboard Identification Model for Layered Stiffness in Ballasted Tracks](https://www.sciencedirect.com/science/article/abs/pii/S0950061826012146)
@@ -148,7 +150,7 @@ Yixiong Xiao, Chaozhi Ma, **Xiaoqian Liu**, Shunwei Shi, Yuqiang He, Chunyu Wang
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SC 2026</div><img src='images/SC2026.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SC 2026</div><img src="{{ '/images/SC2026.png' | relative_url }}" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Time-series forecasting based on fuzzy cognitive maps and GRU-autoencoder
@@ -160,7 +162,7 @@ Time-series forecasting based on fuzzy cognitive maps and GRU-autoencoder
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIVP 2025</div><img src='images/SIVP2025.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIVP 2025</div><img src="{{ '/images/SIVP2025.png' | relative_url }}" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Anomaly Detection for Track Dynamic Inspection Data by Information Fusion Attention and TransDetect

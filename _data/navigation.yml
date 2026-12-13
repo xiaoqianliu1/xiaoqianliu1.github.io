@@ -29,3 +29,35 @@ main:
 
   - title: "Contact"
     url: "/#-contact"
+
+# Chinese homepage links
+main_zh:
+  - title: "关于我"
+    url: "/zh/#about-me"
+
+  - title: "新闻"
+    url: "/zh/#-news"
+
+  - title: "研究方向"
+    url: "/zh/#-research-interests"
+
+  - title: "论文发表"
+    url: "/zh/#-publications"
+
+  - title: "教育经历"
+    url: "/zh/#-education"
+
+  - title: "科研项目"
+    url: "/zh/#-projects"
+
+  - title: "荣誉奖励"
+    url: "/zh/#-honors-and-awards"
+
+  - title: "学术服务"
+    url: "/zh/#-service"
+
+  - title: "加入我们"
+    url: "/zh/#-join-our-group"
+
+  - title: "联系方式"
+    url: "/zh/#-contact"
